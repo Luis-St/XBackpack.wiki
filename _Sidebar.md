@@ -1,1 +1,1 @@
-### Features
+### [Features](https://github.com/Luis-st/Forge-XBackpack/wiki/Features)
