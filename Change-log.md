@@ -1,8 +1,24 @@
 ***
-XBackpack version: 1.4\
-Prevered forge version: 1.18.1-39.0.0\
+XBackpack version: 1.6\
+Prevered forge version: 1.18.2-40.0.15\
 Changes:
-* Added maven publishing
+* Added game test run
+* Reworked some internal methods
+Fixes:
+* Fixed return of a incorrect capability token
+***
+XBackpack version: 1.5\
+Prevered forge version: 1.18.2-40.0.15\
+Changes:
+* Added game test run
+* Reworked some internal methods
+Fixes:
+* Fixed return of a incorrect capability token
+***
+XBackpack version: 1.4\
+Prevered forge version: 1.18.2-40.0.15\
+Changes:
+* Updated minecraft version to 1.18.2
 ***
 XBackpack version: 1.3\
 Prevered forge version: 1.18.1-39.0.0\
