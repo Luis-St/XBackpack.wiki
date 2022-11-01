@@ -108,6 +108,11 @@ The item that most matches the search term comes first.
 The items are sorted by the searched count.
 
 ### Searchbar
+The search bar can be used to search for an item, simply enter the name of the item in the search bar.\
+If you enter a number that is greater than 0 and less than or equal to 64,\
+the system searches for an item that has exactly this stack size.
 
 ### Item merger
-
+The item merger can be used, to stack all items in the storage slots of the backpack,\
+that do not match the maximum stack size of the item, with other items that also do not match the maximum stack size.\
+Furthermore, empty slots between items are filled.
