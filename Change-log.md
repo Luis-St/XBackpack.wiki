@@ -1,13 +1,39 @@
 ***
-XBackpack version: 2.6\
+XBackpack version: 3.0\
+Prevered forge version: 1.19.2-43.1.47\
+Changes:
+* Added data generation for language files
+* Added item filters to the backpack storage
+* Added item sorters with search bar to the backpack storage
+* Added item merger to the backpack storage
+* Reworked the NetworkHandler and the Packet registration
+Fixes:
+* Fixed incorrect rendering of the item count when dragging with an item over a slot
+***
+XBackpack version: 2.9\
 Prevered forge version: 1.19.2-43.1.1\
 Changes:
-* 
+* Added forges GrindstoneEvents to the grindstone extension
+***
+XBackpack version: 2.8\
+Prevered forge version: 1.19.2-43.1.1\
+Changes:
+* Reworked backpack command
+***
+XBackpack version: 2.7\
+Prevered forge version: 1.19.2-43.1.1\
+Changes:
+* Added jei integration
+***
+XBackpack version: 2.6\
+Prevered forge version: 1.19.2-43.1.1\
+Fixes:
+* Fixed anvil extension is not correclty updated
 ***
 XBackpack version: 2.5\
 Prevered forge version: 1.19.2-43.1.1\
 Fixes:
-* Fixed firing of AnvilUpdateEvent 
+* Fixed AnvilUpdateEvent is not fired in extension
 ***
 XBackpack version: 2.4\
 Prevered forge version: 1.19.2-43.1.1\
