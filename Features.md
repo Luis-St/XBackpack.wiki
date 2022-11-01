@@ -77,14 +77,35 @@ Only tools are displayed.
 * **Armor Filter**\
 Only armor is displayed.
 
-The following item filters are default filters they are applied when using the search bar:
+The following item filters are default filters they are applied when using the search bar,\
+it is not possible to disable them, as they run in the background. However, you can apply an additional filter.
 * **Name Filter**\
 Only items that match the search term will be displayed.
 * **Count Filter**\
 Only items that correspond to the entered number are displayed.
 
 ### Item sorters
+The item sorters can be used to sort the items in the storage slots of the backpack,\
+when a sorter is active, the item ordering will be changed based on it.
+The following item sorters can be used:
+* **No Sorter**\
+All items are displayed in the normal order.
+* **Alphabetical Sorter**\
+The items are sorted alphabetically.
+* **Count Downwards Sorter**\
+The items are sorted by the stack size.\
+The item with the largest stack size comes first.
+* **Count Upwards Sorter**\
+The items are sorted by the stack size.\
+The item with the smallest stack size comes first.
 
+The following item sorters are default sorters they are applied when using the search bar,\
+it is not possible to disable them and you cannot apply any other sorter.
+* **Name Sorter**\
+The items are sorted by the search term.\
+The item that most matches the search term comes first.
+* **Count Sorter**\
+The items are sorted by the searched count.
 
 ### Searchbar
 
