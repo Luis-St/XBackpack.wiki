@@ -31,17 +31,37 @@ When the mouse wheel is moved downwards, the tools are swapped in the cycle desc
 
 If you want to get a tool directly from one slot you can press the key defined for it.\
 The default keys are:
-1. Press 'G' for the upper tool slot
-2. Press 'H' for the middle tool slot
-3. Press 'J' for the lower tool slot
+* 'G' for the upper tool slot
+* 'H' for the middle tool slot
+* 'J' for the lower tool slot
 
 ## Extensions
-
+There are 8 extensions.\
+Each extension must be unlocked by craftening the corresponding block.\
+Extensions can also be blocked by the server administrator, in this case no unlocking is possible.\
+The following extensions are available:
+* Crafting table
+* Furnace (include normal furnace, blast furnace and the smoker)
+* Anvil (no name editing possible)
+* Enchantment table
+* Stonecutter
+* Brewing stand
+* Grindstone
+* Smithing table
 
 ## Item modifiers
+The item modifiers can be used to filter the items, sort them or search for an item.
+
 ### Item filters
+The item filters can be used to filter the items in the storage slots of the backpack,\
+when a filter is active, only the items that match the filter are displayed.\
+The following item filters can be used:
+* 
+* 
 
 ### Item sorters
+
+### Searchbar
 
 ### Item merger
 
