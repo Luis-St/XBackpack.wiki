@@ -7,13 +7,15 @@ Changes:
 * Added item sorters with search bar to the backpack storage
 * Added item merger to the backpack storage
 * Reworked the NetworkHandler and the Packet registration
+* Updated to latest version of forge
 Fixes:
 * Fixed incorrect rendering of the item count when dragging with an item over a slot
 ***
 XBackpack version: 2.9\
-Prevered forge version: 1.19.2-43.1.1\
+Prevered forge version: 1.19.2-43.1.39\
 Changes:
 * Added forges GrindstoneEvents to the grindstone extension
+* Updated to latest version of forge
 ***
 XBackpack version: 2.8\
 Prevered forge version: 1.19.2-43.1.1\
