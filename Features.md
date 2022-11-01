@@ -115,5 +115,5 @@ the system searches for an item that has exactly this stack size.
 ### Item merger
 The item merger can be used, to stack all items in the storage slots of the backpack,\
 that do not match the maximum stack size of the item, with other items that also do not match the maximum stack size.\
-Furthermore, empty slots between items are filled.
+Furthermore, empty slots between items are filled.\
 The item merge can only be used if no item filter and no item sorter are active.
