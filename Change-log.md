@@ -1,4 +1,33 @@
 ***
+XBackpack version: 2.6\
+Prevered forge version: 1.19.2-43.1.1\
+Changes:
+* 
+***
+XBackpack version: 2.5\
+Prevered forge version: 1.19.2-43.1.1\
+Fixes:
+* Fixed firing of AnvilUpdateEvent 
+***
+XBackpack version: 2.4\
+Prevered forge version: 1.19.2-43.1.1\
+Changes:
+* Added backpack command to unlock, lock and block the extensions
+Fixes:
+* Fixed cost rendering in anvil extension
+***
+XBackpack version: 2.3\
+Prevered forge version: 1.19.2-43.1.1\
+Changes:
+* Provided a way to allow overrides of extension menus by other mods
+* Added unlocking of extensions
+* Updated to latest version of forge
+***
+XBackpack version: 2.2\
+Prevered forge version: 1.19.2-43.0.2\
+Changes:
+* Updated to latest version of forge
+***
 XBackpack version: 2.1\
 Prevered forge version: 1.19-41.0.100\
 Changes:
@@ -9,7 +38,7 @@ Changes:
 * Added stonecutter extension
 * Added brewing stand extension
 * Added grindstone extension
-* Aded smithing table extension
+* Added smithing table extension
 Fixes:
 * Tool swapping is possible in spectator mode
 * Tool slots are not synced to client
@@ -23,6 +52,7 @@ Changes:
 * Updated to newer network packet registry
 * Added third tool slot
 * Moved tool slots in inventory
+* Updated to latest version of forge
 ***
 XBackpack version: 1.9\
 Prevered forge version: 1.19-41.0.94\
