@@ -56,10 +56,35 @@ The item modifiers can be used to filter the items, sort them or search for an i
 The item filters can be used to filter the items in the storage slots of the backpack,\
 when a filter is active, only the items that match the filter are displayed.\
 The following item filters can be used:
-* 
-* 
+* **None Filter**\
+All items are displayed.
+* **Max Count Filter**\
+Only items that have the maximum stack size are displayed.
+* **Enchantable Filter**\
+Only items that can be enchanted are displayed.
+* **Enchanted Filter**\
+Only items that are enchanted are displayed.
+* **Damageable Filter**\
+Only items that can be damaged are displayed.
+* **Damaged Filter**\
+Only items that are damaged are displayed.
+* **Edible Filter**\
+Only items that are edible are displayed.
+* **Weapon Filter**\
+Only weapons are displayed.
+* **Tool Filter**\
+Only tools are displayed.
+* **Armor Filter**\
+Only armor is displayed.
+
+The following item filters are default filters they are applied when using the search bar:
+* **Name Filter**\
+Only items that match the search term will be displayed.
+* **Count Filter**\
+Only items that correspond to the entered number are displayed.
 
 ### Item sorters
+
 
 ### Searchbar
 
