@@ -1,4 +1,12 @@
 ***
+XBackpack version: 3.1\
+Prevered forge version: 1.19.2-43.1.47\
+Changes:
+* Updated the language translations
+* Added extension as a command subpart
+* Added stackable and none stackable item filter
+* Added namespace and tag item search
+***
 XBackpack version: 3.0\
 Prevered forge version: 1.19.2-43.1.47\
 Changes:
