@@ -58,6 +58,10 @@ when a filter is active, only the items that match the filter are displayed.\
 The following item filters can be used:
 * **None Filter**\
 All items are displayed.
+* **Stackable Filter**\
+Only items that are stackable are displayed.
+* **None Stackable Filter**\
+Only items that are not stackable are displayed.
 * **Max Count Filter**\
 Only items that have the maximum stack size are displayed.
 * **Enchantable Filter**\
@@ -81,6 +85,10 @@ The following item filters are default filters they are applied when using the s
 it is not possible to disable them, as they run in the background. However, you can apply an additional filter.
 * **Name Filter**\
 Only items that match the search term will be displayed.
+* **Namespace Filter**\
+Only items are displayed whose namespace corresponds the entered search term.
+* **Tag Filter**\
+Only items that are subordinate the entered tag are displayed.
 * **Count Filter**\
 Only items that correspond to the entered number are displayed.
 
@@ -104,13 +112,18 @@ it is not possible to disable them and you cannot apply any other sorter.
 * **Name Sorter**\
 The items are sorted by the search term.\
 The item that most matches the search term comes first.
+* **Namespace Sorter**\
+The items are sorted by the searched namespace.
+* **Tag Sorter**\
+The items are sorted by the searched tag.
 * **Count Sorter**\
 The items are sorted by the searched count.
-
 ### Searchbar
-The search bar can be used to search for an item, simply enter the name of the item in the search bar.\
+The search bar can be used to search for an item, simply enter the name of the item into the search bar.\
 If you enter a number that is greater than 0 and less than or equal to 64,\
-the system searches for an item that has exactly this stack size.
+the system searches for items that have exactly this stack size.\
+If you enter '@' as a prefix, you can search for items in a specific namespace.\
+It is also possible to use a '#' as a prefix then the system searches for items that are subordinate in the entered tag.
 
 ### Item merger
 The item merger can be used, to stack all items in the storage slots of the backpack,\
