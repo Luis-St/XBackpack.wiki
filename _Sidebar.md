@@ -1,4 +1,5 @@
 ### [Home](https://github.com/Luis-st/Forge-XBackpack/wiki)
 ### [Features](https://github.com/Luis-st/Forge-XBackpack/wiki/Features)
+### [Commands](https://github.com/Luis-st/Forge-XBackpack/wiki/Commands)
 ### [Important Changes](https://github.com/Luis-st/Forge-XBackpack/wiki/Important-changes)
 ### [Change log](https://github.com/Luis-st/Forge-XBackpack/wiki/Change-log)
