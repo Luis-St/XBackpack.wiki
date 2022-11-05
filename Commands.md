@@ -23,9 +23,10 @@ The syntax of the command is as follows:
 **Extension**: The backpack extension whose status should be changed, if '*' is used all extensions will be changed at once.\
 **State**: The status to be changed to. Omitting the status will output the current status of the backpack extension.
 
-
-
 ## Tooltip command
 ### Usage
+The tooltip command can be used to enable or disable the advanced tooltip for the item modifiers.
 
 ### Syntax
+The syntax of the command is as follows:
+> /tooltip <disable|enable>
