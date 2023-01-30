@@ -1,5 +1,10 @@
 ***
 XBackpack version: 3.2\
+Prevered forge version: 1.19.3-44.1.8\
+Changes:
+* Updated to latest version of forge
+***
+XBackpack version: 3.2\
 Prevered forge version: 1.19.2-43.1.47\
 Changes:
 * Added missing item modifier translations
