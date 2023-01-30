@@ -5,7 +5,6 @@ Changes:
 
 **Warnings**:
 * Worlds created with an older version of XBackpack will be corrupted\
-We work on a fix
 ***
 XBackpack version: 2.4\
 Changes:
