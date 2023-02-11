@@ -17,7 +17,7 @@ and the player can no longer unlock it by crafting the corresponding block.
 
 ### Syntax
 The syntax of the command is as follows:
->/backpack extension <player> <*|extension> <blocked|locked|unlocked>
+>/backpack extension \<player> <*|extension> <blocked|locked|unlocked>
 
 **Player**: The player for which the changes come into force, the command only supports one player.\
 **Extension**: The backpack extension whose status should be changed, if '*' is used all extensions will be changed at once.\
