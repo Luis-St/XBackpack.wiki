@@ -4,7 +4,7 @@ Changes:
 * Breaking changes in the way we save the backpack to disk
 
 **Warnings**:
-* Worlds created with an older version of XBackpack will be corrupted\
+* Worlds created with an older version of XBackpack will be corrupted
 ***
 XBackpack version: 2.4\
 Changes:
