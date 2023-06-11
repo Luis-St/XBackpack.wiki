@@ -1,5 +1,10 @@
 ***
 XBackpack version: 3.3\
+Prevered forge version: 1.20-46.0.13\
+Changes:
+* Updated minecraft version to 1.20
+***
+XBackpack version: 3.3\
 Prevered forge version: 1.19.4-45.0.40\
 Changes:
 * Improved performance when adding items to the Backpack
