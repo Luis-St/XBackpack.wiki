@@ -78,6 +78,8 @@ Only items that are edible are displayed.
 Only items that can be repaired are displayed.
 * **Fire Resistant Filter**\
 Only items that are resistant to fire are displayed.
+* **Food Filter**\
+Only food is displayed.
 * **Weapon Filter**\
 Only weapons are displayed.
 * **Tool Filter**\
