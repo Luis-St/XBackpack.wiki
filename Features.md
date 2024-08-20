@@ -72,9 +72,9 @@ Only items that are enchanted are displayed.
 Only items that can be damaged are displayed.
 * **Damaged Filter**\
 Only items that are damaged are displayed.
-* **Edible Filter (Removed in 1.21)**\
+* **Edible Filter (Merged in 1.21 with 'Food Filter')**\
 Only items that are edible are displayed.
-* **Repairable Filter (Removed in 1.21)**\
+* **Repairable Filter (Removed in 1.21, will return in 1.21.1)**\
 Only items that can be repaired are displayed.
 * **Fire Resistant Filter**\
 Only items that are resistant to fire are displayed.
