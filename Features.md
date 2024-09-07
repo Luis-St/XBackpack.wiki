@@ -37,7 +37,7 @@ The default keys are:
 
 ## Extensions
 There are 8 extensions.\
-Each extension must be unlocked by craftening the corresponding block.\
+Each extension must be unlocked by crafting the corresponding block.\
 Extensions can also be blocked by the server administrator, in this case no unlocking is possible.\
 The following extensions are available:
 * Crafting table
